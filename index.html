@@ -1,59 +1,239 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Happiness Free</title>
-    <style>
-        body{
-            font-family: Arial, sans-serif;
-            background:#f4f4f4;
-            margin:0;
-            padding:0;
-        }
-        header{
-            background:linear-gradient(to right, blue, green);
-            color:white;
-            text-align:center;
-            padding:30px;
-        }
-        .content{
-            padding:20px;
-            text-align:center;
-        }
-        .button{
-            background:green;
-            color:white;
-            padding:10px 20px;
-            text-decoration:none;
-            border-radius:5px;
-        }
-        footer{
-            background:#222;
-            color:white;
-            text-align:center;
-            padding:15px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happiness Free - Watch. Share. Smile.</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+header{
+    background:linear-gradient(135deg,#0066ff,#00c853);
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    color:white;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ff1744;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.section{
+    padding:50px 20px;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.video-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.video-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.video-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.video-card h3{
+    padding:15px;
+}
+
+.categories{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.category{
+    background:#0066ff;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+.highlight{
+    background:white;
+    text-align:center;
+    padding:40px;
+    margin:20px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.mobile-menu{
+    display:none;
+}
+
+@media(max-width:768px){
+
+nav{
+    display:none;
+}
+
+.mobile-menu{
+    display:block;
+    font-size:24px;
+}
+
+.hero h1{
+    font-size:35px;
+}
+
+}
+
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>Happiness Free</h1>
-    <p>Watch. Share. Smile.</p>
+    <div class="logo">HAPPINESS FREE</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shorts</a>
+        <a href="#">Videos</a>
+        <a href="#">Live</a>
+        <a href="#">Upload</a>
+    </nav>
+
+    <div class="mobile-menu">☰</div>
 </header>
 
-<div class="content">
-    <h2>Welcome to Happiness Free</h2>
-    <p>Share and download videos easily.</p>
+<section class="hero">
+    <h1>Watch. Share. Smile.</h1>
+    <p>The Future of Video Sharing Starts Here</p>
+    <a href="#" class="btn">Upload Video</a>
+</section>
 
-    <a href="#" class="button">Upload Video</a>
+<section class="section">
+    <h2>🔥 Trending Videos</h2>
 
-    <h3>Featured Videos</h3>
-    <p>Videos approved by admin will appear here.</p>
+    <div class="video-grid">
+
+        <div class="video-card">
+            <img src="https://via.placeholder.com/400x200">
+            <h3>Trending Video 1</h3>
+        </div>
+
+        <div class="video-card">
+            <img src="https://via.placeholder.com/400x200">
+            <h3>Trending Video 2</h3>
+        </div>
+
+        <div class="video-card">
+            <img src="https://via.placeholder.com/400x200">
+            <h3>Trending Video 3</h3>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>⚡ Categories</h2>
+
+    <div class="categories">
+        <div class="category">Comedy</div>
+        <div class="category">Music</div>
+        <div class="category">Movies</div>
+        <div class="category">Sports</div>
+        <div class="category">Gaming</div>
+        <div class="category">Education</div>
+        <div class="category">News</div>
+    </div>
+</section>
+
+<div class="highlight">
+    <h2>😊 Smile of the Day</h2>
+    <p>A special video selected daily by Happiness Free.</p>
+</div>
+
+<div class="highlight">
+    <h2>🇲🇼 Discover Malawi</h2>
+    <p>Explore local creators and trending videos from Malawi.</p>
 </div>
 
 <footer>
-    <p>Location: Lilongwe</p>
-    <p>Phone: 0889230000</p>
+    <h3>HAPPINESS FREE</h3>
+    <p>Watch. Share. Smile.</p>
+    <br>
+    <p>📍 Lilongwe, Malawi</p>
+    <p>📞 0889230000</p>
+    <br>
+    <p>© 2026 Happiness Free. All Rights Reserved.</p>
 </footer>
 
 </body>
